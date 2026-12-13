@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://natobetgiris.online/sitemap.xml
